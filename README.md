@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GLaDOS Terminal Web UI
 
-## Getting Started
+A full-blown Aperture Science styled terminal to talk to GLaDOS.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Aperture Science Theme**: Meticulously designed to fit the Portal aesthetic.
+- **Terminal Interface**: Command-line style interaction.
+- **GLaDOS Voice**: Communicates with a remote endpoint to get GLaDOS's spoken responses.
+- **Responsive Design**: Works on desktops, tablets, and mobile devices.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Configure Environment**:
+   Create a `.env` file in the root directory and add the following:
+   ```env
+   NEXT_PUBLIC_GLADOS_ENDPOINT=your_endpoint_url
+   ```
+   The endpoint should accept a `POST` request with `input` and `Voice` (set to `glados`) parameters and return an MP3 file.
 
-## Learn More
+3. **Run the Application**:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## Open Source
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is open source and designed for the enrichment of all test subjects.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Cake and grief counseling will be available at the conclusion of the test.*
