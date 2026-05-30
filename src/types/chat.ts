@@ -12,4 +12,5 @@ export interface SelfHostedConfig {
   protocol: string;
   host: string;
   port: string;
+  useWebSocket?: boolean;
 }
