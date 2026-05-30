@@ -15,7 +15,7 @@ export const ChatArea = ({ messages, isLoading, elapsedTime, scrollRef }: ChatAr
   return (
     <div 
       ref={scrollRef}
-      className="flex-1 overflow-y-auto p-4 md:p-8 space-y-4 md:space-y-6 scrollbar-hide"
+      className="flex-1 p-2 sm:p-4 md:p-8 space-y-4 md:space-y-6"
     >
       {messages.map((msg, i) => (
         <ChatMessage 

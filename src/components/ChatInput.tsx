@@ -11,7 +11,7 @@ export const ChatInput = ({ input, setInput, handleSubmit, isLoading }: ChatInpu
   const [isFocused, setIsFocused] = React.useState(false);
 
   return (
-    <form onSubmit={handleSubmit} className="p-4 sm:p-8 bg-black/50 flex flex-col gap-2 relative z-40">
+    <form onSubmit={handleSubmit} className="p-3 sm:p-8 bg-black/50 flex flex-col gap-1 sm:gap-2 relative z-40">
       <div className="flex items-center gap-4">
         <span className="text-aperture-orange font-bold text-lg animate-pulse">&gt;</span>
         <div className="flex-1 relative flex items-center overflow-hidden">
@@ -25,7 +25,7 @@ export const ChatInput = ({ input, setInput, handleSubmit, isLoading }: ChatInpu
             className="absolute inset-0 w-full bg-transparent border-none outline-none text-white text-lg placeholder:text-aperture-gray/50 tracking-widest z-10 caret-transparent"
             autoFocus
           />
-          <div className="flex items-center pointer-events-none whitespace-pre text-lg tracking-widest min-h-[1.5rem]">
+          <div className="flex items-center pointer-events-none whitespace-pre text-lg tracking-widest min-h-6">
             <span className="text-transparent">{input}</span>
             {isFocused && (
               <div className="w-2.5 h-5 bg-aperture-orange cursor-blink shadow-[0_0_8px_rgba(247,148,30,0.6)]"></div>

@@ -13,13 +13,13 @@ export const ChatMessage = ({ msg, index, isLast }: ChatMessageProps) => (
   <div key={msg.id || index} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
     <div className={`max-w-[85%] ${msg.role === 'user' ? 'text-right' : 'text-left'}`}>
       <div className={`flex items-center gap-2 mb-2 ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-        {msg.role === 'glados' && <span className="w-4 h-[2px] bg-aperture-orange"></span>}
+        {msg.role === 'glados' && <span className="w-4 h-0.5 bg-aperture-orange"></span>}
         <span className={`text-[10px] uppercase tracking-[0.4em] font-bold ${msg.role === 'user' ? 'text-cyan-400' : 'text-aperture-orange'}`}>
           {msg.role === 'user' ? 'SUBJECT_ID_1729' : 'GLaDOS_v3.11'}
         </span>
-        {msg.role === 'user' && <span className="w-4 h-[2px] bg-cyan-400"></span>}
+        {msg.role === 'user' && <span className="w-4 h-0.5 bg-cyan-400"></span>}
       </div>
-      <p className={`text-base md:text-lg leading-relaxed ${msg.role === 'user' ? 'text-cyan-50 shadow-cyan-500/50' : 'text-aperture-orange glow'} whitespace-pre-wrap`}>
+      <p className={`text-sm sm:text-base md:text-lg leading-relaxed ${msg.role === 'user' ? 'text-cyan-50 shadow-cyan-500/50' : 'text-aperture-orange glow'} whitespace-pre-wrap ${msg.text.includes('.,-:;//;:=,') ? 'text-[6px] sm:text-[10px] md:text-xs leading-[1.1] font-mono overflow-x-auto scrollbar-hide' : ''}`}>
         {msg.role === 'user' && <span className="text-cyan-400 mr-2">SUB:</span>}
         {msg.text}
       </p>

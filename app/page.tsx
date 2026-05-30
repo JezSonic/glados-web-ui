@@ -35,7 +35,7 @@ export default function Home() {
   } = useGLaDOS();
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-0 sm:p-4 bg-[#0a0a0a] relative overflow-hidden font-terminal selection:bg-aperture-orange selection:text-black">
+    <div className="h-screen sm:min-h-screen flex items-center justify-center p-0 sm:p-4 bg-[#0a0a0a] relative overflow-hidden font-terminal selection:bg-aperture-orange selection:text-black">
       <BackgroundDecoration />
       <audio ref={audioRef} className="hidden" />
       
@@ -50,7 +50,7 @@ export default function Home() {
             <AsciiSide />
           </div>
           
-          <div className="flex-1 flex flex-col overflow-hidden border-x border-aperture-gray/20">
+          <div className="flex-1 flex flex-col min-h-0 overflow-hidden border-x border-aperture-gray/20 relative">
             <TerminalHeader 
               volume={volume} 
               setVolume={setVolume} 
@@ -59,8 +59,8 @@ export default function Home() {
 
             <ProtocolTabs activeTab={activeTab} setActiveTab={setActiveTab} />
 
-            <div className="flex-1 flex overflow-hidden">
-              <div className="flex-1 flex flex-col overflow-hidden">
+            <div className="flex-1 flex flex-col overflow-y-auto overflow-x-hidden aperture-scrollbar relative">
+              <div className="flex-1 flex flex-col min-h-0">
                 {activeTab === 'chat' && <SessionStatus />}
 
                 <AsciiBar 
